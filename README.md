@@ -1,42 +1,45 @@
 <div align="center">
   <img src="assets/banner.jpg" width="100%" alt="Ranavar — backend, инструменты разработчика и игровые интеграции">
-  
+
   <br><br>
 
-  **Создаю MCP-инфраструктуру, инструменты для разработчиков и приложения для игровых сообществ.**
+  <p><b>Создаю MCP-инфраструктуру, инструменты для разработчиков<br>и приложения для игровых сообществ.</b></p>
 
   <p>
-    <a href="#-проекты">Проекты</a> &nbsp;·&nbsp; 
-    <a href="#-стек-и-технологии">Стек</a> &nbsp;·&nbsp; 
-    <a href="https://github.com/NikitaRTN?tab=repositories">Все репозитории ↗</a>
+    <img src="assets/icons/projects.svg" width="14" height="14" alt=""> <a href="#projects">Проекты</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <img src="assets/icons/stack.svg" width="14" height="14" alt=""> <a href="#stack">Стек</a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/NikitaRTN?tab=repositories">Все репозитории <img src="assets/icons/arrow.svg" width="12" height="12" alt="↗"></a>
   </p>
+
+  <a href="#projects"><img src="assets/ui/scroll-down.svg" width="100%" alt="К проектам"></a>
 </div>
 
----
-
-### 📦 Проекты
+<a name="projects"></a>
+### <img src="assets/icons/projects.svg" width="22" height="22" align="top" alt=""> Проекты
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NikitaRTN/mcp-stack"><b>MCP Hub 3 ↗</b></a> &nbsp;·&nbsp; <sub>Инфраструктура</sub>
+      <img src="assets/icons/server.svg" width="18" height="18" align="top" alt=""> <a href="https://github.com/NikitaRTN/mcp-stack"><b>MCP Hub 3</b> <img src="assets/icons/arrow.svg" width="12" height="12" alt="↗"></a> &nbsp;·&nbsp; <sub>Инфраструктура</sub>
       <p>Self-hosted платформа для MCP-сервисов: управление процессами, инструменты, авторизация и живые журналы.</p>
       <p><code>Python</code> <code>JavaScript</code> <code>SQLite</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NikitaRTN/Horizon-Patcher"><b>Horizon Patcher ↗</b></a> &nbsp;·&nbsp; <sub>Игровые инструменты</sub>
+      <img src="assets/icons/wrench.svg" width="18" height="18" align="top" alt=""> <a href="https://github.com/NikitaRTN/Horizon-Patcher"><b>Horizon Patcher</b> <img src="assets/icons/arrow.svg" width="12" height="12" alt="↗"></a> &nbsp;·&nbsp; <sub>Игровые инструменты</sub>
       <p>Портативный патчер официального лаунчера Horizon: тонкая настройка приватности и проверка обновлений.</p>
       <p><code>Rust</code> <code>Windows</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/NikitaRTN/OpenDoter"><b>OpenDoter ↗</b></a> &nbsp;·&nbsp; <sub>Dota 2</sub>
+      <img src="assets/icons/chart.svg" width="18" height="18" align="top" alt=""> <a href="https://github.com/NikitaRTN/OpenDoter"><b>OpenDoter</b> <img src="assets/icons/arrow.svg" width="12" height="12" alt="↗"></a> &nbsp;·&nbsp; <sub>Dota 2</sub>
       <p>Веб-интерфейс для анализа матчей и профилей игроков. Включает отдельный <a href="https://github.com/NikitaRTN/OpenDoter-API">API и парсер реплеев</a>.</p>
       <p><code>PHP</code> <code>Java</code> <code>Python</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/NikitaRTN/SkHttp-Rework"><b>SkHttp-Rework ↗</b></a> &nbsp;·&nbsp; <sub>Minecraft</sub>
+      <img src="assets/icons/cube.svg" width="18" height="18" align="top" alt=""> <a href="https://github.com/NikitaRTN/SkHttp-Rework"><b>SkHttp-Rework</b> <img src="assets/icons/arrow.svg" width="12" height="12" alt="↗"></a> &nbsp;·&nbsp; <sub>Minecraft</sub>
       <p>Инструментарий для работы с HTTP/HTTPS-запросами и веб-интеграциями на серверах Minecraft (Skript).</p>
       <p><code>Java</code> <code>Skript</code></p>
     </td>
@@ -45,9 +48,10 @@
 
 > **Также в профиле:** **[SkriptWebAPI ↗](https://github.com/NikitaRTN/SkriptWebAPI)** — поддерживаемый форк Web API и HTTP-сервера для Skript.
 
----
+<p align="center"><img src="assets/ui/divider.svg" width="100%" alt=""></p>
 
-### 🛠 Стек и технологии
+<a name="stack"></a>
+### <img src="assets/icons/stack.svg" width="22" height="22" align="top" alt=""> Стек и технологии
 
 **Языки программирования**  
 ![Rust](https://img.shields.io/badge/Rust-18181B?style=flat-square&logo=rust&logoColor=white)
@@ -64,7 +68,7 @@
 ![MCP](https://img.shields.io/badge/MCP-18181B?style=flat-square)
 ![HTTP / SSE / OAuth](https://img.shields.io/badge/HTTP_·_SSE_·_OAuth-18181B?style=flat-square)
 
----
+<p align="center"><img src="assets/ui/divider.svg" width="100%" alt=""></p>
 
 <div align="center">
   <details>
