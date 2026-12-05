@@ -68,14 +68,11 @@
 ![MCP](https://img.shields.io/badge/MCP-18181B?style=flat-square)
 ![HTTP / SSE / OAuth](https://img.shields.io/badge/HTTP_·_SSE_·_OAuth-18181B?style=flat-square)
 
+**Переход на IPv6: текущий статус**  
+<img src="assets/ipv4-ipv6.jpg" width="420" alt="Схема перехода с IPv4 на IPv6">
+
 <p align="center"><img src="assets/ui/divider.svg" width="100%" alt=""></p>
 
 <div align="center">
-  <details>
-    <summary><sub>Сетевой юмор (IPv4 vs IPv6)</sub></summary>
-    <br>
-    <img src="assets/ipv4-ipv6.jpg" width="420" alt="Мем об эволюции от IPv4 к IPv6">
-  </details>
-  <br>
   <sub>Вопросы, баг-репорты и предложения — в разделе <b>Issues</b> соответствующего репозитория.</sub>
 </div>
